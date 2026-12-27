@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="./robo_bg.png" width="100%" alt="Robolution - Official Robotics Club of BIT Mesra" />
-
-<br/><br/>
-
 # ROBOLUTION
 ### THE OFFICIAL ROBOTICS CLUB OF BIT MESRA
 
