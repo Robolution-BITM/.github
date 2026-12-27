@@ -1,10 +1,7 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Robolution-BITM/.github/main/profile/robo_bg.png" width="100%" alt="Robolution — Official Robotics Club of BIT Mesra" />
-
 <br/><br/>
 
-# R O B O L U T I O N
+<h1># R O B O L U T I O N</h1>
 
 **OFFICIAL ROBOTICS CLUB OF BIT MESRA**
 
