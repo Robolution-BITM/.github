@@ -1,7 +1,7 @@
 <div align="center">
 <br/><br/>
 
-<h1># R O B O L U T I O N</h1>
+# R O B O L U T I O N
 
 **OFFICIAL ROBOTICS CLUB OF BIT MESRA**
 
